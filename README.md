@@ -1,4 +1,4 @@
-﻿# Online Bookstore â€” DevOps Deployment and Monitoring
+﻿# Online Bookstore” DevOps Deployment and Monitoring
 
 ## Project Overview
 
@@ -130,7 +130,7 @@ The alert was tested using a simulated 10% error rate with `vector(10)`. The ori
 
 The application catalogue, demo order functionality, Kubernetes resources, Prometheus targets, monitoring dashboard and alert behavior were tested.
 
-Examination screenshots are available in the `screenshots` directory.
+Examination screenshots are available in the File submitted on Moodle.
 
 ## Conclusion
 
